@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<title>VR.Zen · Executivo</title>
+<title>VR.Zen · Bem-estar em realidade virtual para empresas</title>
 <meta name="description" content="Experiência de realidade virtual para saúde mental e bem-estar no ambiente corporativo, da Caixote Histórias Imersivas.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -20,8 +20,12 @@
 <meta name="twitter:title" content="VR.Zen · Bem-estar em realidade virtual">
 <meta name="twitter:description" content="Experiência de realidade virtual para saúde mental e bem-estar no ambiente corporativo, da Caixote Histórias Imersivas.">
 <meta name="twitter:image" content="https://caixotexr.com/vrzen/img/og.jpg">
-<meta name="claude:search" content="Página de apresentação do VR.Zen, experiência de realidade virtual para saúde mental e bem-estar no ambiente corporativo. Rolagem vertical longa com animações de entrada e saída, parallax e letreiros que correm na horizontal, em fundo off-white com verde-musgo, coral e ocre, colagens de plantas, pássaros e bonsai. Mostra dados de saúde mental, as oito jornadas guiadas com links para assistir, vídeo do case, evidências científicas num mostrador giratório, formatos de contratação, alinhamento à NR-1, parceiros, clipping e contato. Parecida com um site institucional ou landing page de produto.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://caixotexr.com/vrzen/">
+<link rel="icon" href="https://caixotexr.com/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="https://caixotexr.com/favicon-32.png">
+<link rel="apple-touch-icon" href="https://caixotexr.com/apple-touch-icon.png">
+<meta name="theme-color" content="#e8e9e4">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,400;0,500;0,700;0,800;1,400&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
@@ -506,6 +510,25 @@ button.btn{font-family:inherit;cursor:pointer}
 h1,h2,h3,h4,.ep .card b,.kick,.kick2,.kick3,.intro{text-wrap:balance}
 p,li{text-wrap:pretty}
 .plan h2{font-size:clamp(26px,2.9vw,40px)!important;letter-spacing:.1em}
+/* ajustes dez/2026 */
+.src a{color:inherit;text-underline-offset:3px}
+.btn:hover{color:var(--ink)}
+.btn.ghost:hover{color:var(--light)}
+.btn.cor{background:var(--coral);color:var(--ink)}
+.btn.cor:hover{background:var(--light);color:var(--ink)}
+.press .btn,#mdl .btn{color:var(--ink)}
+#mdl .btn:hover{background:var(--green);color:var(--light)}
+#mdl .mx:hover,.ep .yt:hover,nav .cta a:hover{color:var(--ink)}
+.arch:nth-child(1),.arch:nth-child(2),.arch:nth-child(4){color:var(--ink)}
+.arch .sub{opacity:1}
+.ep .card{color:var(--ink)}
+.contrib,.contrib h2{color:var(--ink)}
+.c4 div:nth-child(even){border-color:rgba(26,26,26,.5)}
+.fab{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:35;display:none;align-items:center;min-height:48px;padding:0 20px;border-radius:999px;background:var(--green);color:var(--light);text-decoration:none;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;box-shadow:0 8px 24px rgba(15,21,16,.28);opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .3s,transform .3s}
+.fab.on{opacity:1;transform:none;pointer-events:auto}
+@media(max-width:900px){.fab{display:inline-flex}}
+@media(max-width:700px){.zen .zart{width:142vw;margin-left:-23.7vw}}
+.btn svg.ic{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 </style>
 </head>
 <body>
@@ -523,9 +546,11 @@ p,li{text-wrap:pretty}
    <li><a href="#eps">Jornadas</a></li>
    <li><a href="#ciencia">Ciência</a></li>
    <li><a href="#formatos">Formatos</a></li>
+   <li class="cta"><a href="#contato">Agendar demonstração</a></li>
   </ul>
  </div>
 </nav>
+<a class="fab" id="fab" href="#contato">Agendar demonstração</a>
 
 <div class="hero-pin" id="heroPin">
 <header class="hero" id="inicio">
@@ -570,10 +595,10 @@ p,li{text-wrap:pretty}
   <div class="arches">
    <article class="arch" data-rv>
     <svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><path d="M12 28h32v8a16 16 0 0 1-16 16h0a16 16 0 0 1-16-16z"/><path d="M44 31h3a6.5 6.5 0 0 1 0 13h-5"/><path d="M21 20c0-4 4-5 4-9M29 20c0-4 4-5 4-9M37 20c0-4 4-5 4-9"/><path d="M8 58h40"/></svg>
-    <h3>Desacelere</h3><div class="sub">Sessões de 8 a 15 minutos</div><p>Cabe na pausa do café. Não precisa de bloqueio de agenda nem de coragem para meditar uma hora.</p></article>
+    <h3>Desacelere</h3><div class="sub">Sessões de 7 a 9 minutos</div><p>Cabe na pausa do café. Não precisa de bloqueio de agenda nem de coragem para meditar uma hora.</p></article>
    <article class="arch" data-rv data-d="70">
     <svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="20" width="52" height="24" rx="11"/><circle cx="21" cy="32" r="5"/><circle cx="43" cy="32" r="5"/><path d="M26 32h12"/><path d="M14 52c6-4 12-4 18 0s12 4 18 0"/></svg>
-    <h3>Mergulhe</h3><div class="sub">Imersão verdadeira</div><p>O óculos vira santuário. Sem notificações, sem multitarefa — só presença.</p></article>
+    <h3>Mergulhe</h3><div class="sub">Imersão verdadeira</div><p>Os óculos viram santuário. Sem notificações, sem multitarefa — só presença.</p></article>
    <article class="arch" data-rv data-d="140">
     <svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 60V38"/><path d="M32 38C32 28 18 26 14 14"/><path d="M32 38c0-10 14-12 18-24"/><path d="M32 38V12"/><circle cx="14" cy="11" r="3.5"/><circle cx="50" cy="11" r="3.5"/><circle cx="32" cy="8" r="3.5"/></svg>
     <h3>Escolha</h3><div class="sub">Oito caminhos</div><p>Cada colaborador escolhe a experiência que mais combina com ele naquele momento.</p></article>
@@ -590,18 +615,18 @@ p,li{text-wrap:pretty}
   <p class="lead" data-rv data-d="40">Os dados de <b>saúde mental</b> no Brasil são, antes de tudo, histórias de pessoas que <b>precisaram parar.</b></p>
   <div class="circles">
    <div class="circ" data-rv>
-    <div class="disc" data-prog><img class="pxi" data-px=".08" src="img/stat2.webp" alt="Ponte estaiada sobre o rio em São Paulo, em preto e branco"><div class="big">+<span data-count="440">440</span> <small>mil</small></div></div>
-    <p><b>+440 mil pessoas precisaram se afastar do trabalho</b> em 2024.</p>
+    <div class="disc" data-prog><img loading="lazy" decoding="async" class="pxi" data-px=".08" src="img/stat2.webp" alt="Ponte estaiada sobre o rio em São Paulo, em preto e branco"><div class="big">+<span data-count="440">440</span> <small>mil</small></div></div>
+    <p><b>+440 mil pessoas precisaram se afastar do trabalho</b> por transtornos mentais em 2024.</p>
     <p class="src">Fonte: Ministério da Previdência Social</p>
    </div>
    <div class="circ" data-rv data-d="80">
-    <div class="disc" data-prog><img class="pxi" data-px=".08" src="img/stat1.webp" alt="Pessoa com as mãos na cabeça diante do computador"><div class="pie" style="--pc:var(--ochre);--pv:68"></div><div class="big">+<span data-count="68">68</span>%</div></div>
-    <p><b>+68% de crescimento</b> nos afastamentos por <b>saúde mental</b> por ano.</p>
+    <div class="disc" data-prog><img loading="lazy" decoding="async" class="pxi" data-px=".08" src="img/stat1.webp" alt="Pessoa com as mãos na cabeça diante do computador"><div class="pie" style="--pc:var(--ochre);--pv:68"></div><div class="big">+<span data-count="68">68</span>%</div></div>
+    <p><b>+68% de crescimento</b> nos afastamentos por <b>saúde mental</b> em um ano.</p>
     <p class="src">Fonte: INSS · 2023 → 2024</p>
    </div>
    <div class="circ" data-rv data-d="160">
-    <div class="disc" data-prog><img class="pxi" data-px=".08" src="img/stat3.webp" alt="Multidão atravessando uma faixa de pedestres"><div class="pie" style="--pc:var(--coral);--pv:30"></div><div class="big">+<span data-count="30">30</span>%</div></div>
-    <p><b>+30% dos colaboradores brasileiros</b> relatam <b>sintomas de burnout.</b></p>
+    <div class="disc" data-prog><img loading="lazy" decoding="async" class="pxi" data-px=".08" src="img/stat3.webp" alt="Multidão atravessando uma faixa de pedestres"><div class="pie" style="--pc:var(--coral);--pv:30"></div><div class="big">+<span data-count="30">30</span>%</div></div>
+    <p><b>Mais de 30% dos colaboradores brasileiros</b> relatam <b>sintomas de burnout.</b></p>
     <p class="src">Fonte: ISMA-BR e estudos correlatos</p>
    </div>
   </div>
@@ -633,7 +658,7 @@ p,li{text-wrap:pretty}
     <p>ao PIB global até 2050, com redução de afastamentos, mais engajamento e mais produtividade.</p>
    </div>
   </div>
-  <p class="src" data-rv>Fonte: Creating Workplace Environments that Support Brain Health</p>
+  <p class="src" data-rv>Fonte: <a href="https://www.sodexo.com/blog/our-everyday-stories/reports/workplace-brain-health" target="_blank" rel="noopener">Creating Workplace Environments that Support Brain Health</a> · Sodexo, 2026</p>
  </div>
 </section>
 
@@ -642,11 +667,11 @@ p,li{text-wrap:pretty}
   <div>
    <h2 data-rv="l">Uma iniciativa alinhada ao novo padrão da NR-1</h2>
    <p data-rv data-d="40">O <b>novo dever das empresas</b> não é apenas reagir ao adoecimento. É criar ambientes, processos e práticas de prevenção.</p>
-   <p data-rv data-d="80">A partir de 26 de maio de 2026, o Ministério do Trabalho passou a exigir que as empresas comprovem a <b>gestão de riscos psicossociais.</b> O VR.Zen já nasceu respondendo a esse padrão.</p>
+   <p data-rv data-d="80">Desde 26 de maio de 2026, o Ministério do Trabalho exige que as empresas comprovem a <b>gestão de riscos psicossociais.</b> O VR.Zen já nasceu respondendo a esse padrão.</p>
    <p class="src" data-rv>Fontes: Portaria MTE 1.419/2024 e Portaria MTE 765/2025 · Ministério do Trabalho e Emprego</p>
   </div>
   <div data-pxbox style="position:relative">
-   <img class="bon pxi" data-sway="1.4" data-px="-.12" src="img/bonsai2.webp" alt="Bonsai em preto e branco sobre rocha">
+   <img loading="lazy" decoding="async" class="bon pxi" data-sway="1.4" data-px="-.12" src="img/bonsai2.webp" alt="Bonsai em preto e branco sobre rocha">
   </div>
  </div>
 </section>
@@ -656,7 +681,7 @@ p,li{text-wrap:pretty}
  <div class="wrap">
   <h2 data-rv="l">Como o VR.Zen contribui:</h2>
   <div class="c4">
-   <div data-rv="s"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="8" width="34" height="44" rx="4"/><path d="M20 20h18M20 28h18M20 36h10"/><circle cx="46" cy="46" r="11"/><path d="M41 46l4 4 7-8"/></svg><h3>Ação concreta documentada</h3><p>Cada exibição gera registros, colaboradores atendidos, episódios escolhidos, NPS.</p></div>
+   <div data-rv="s"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="8" width="34" height="44" rx="4"/><path d="M20 20h18M20 28h18M20 36h10"/><circle cx="46" cy="46" r="11"/><path d="M41 46l4 4 7-8"/></svg><h3>Ação concreta documentada</h3><p>Cada exibição gera registros: colaboradores atendidos, episódios escolhidos e NPS.</p></div>
    <div data-rv="s" data-d="60"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6l22 8v15c0 15-10 25-22 29C20 54 10 44 10 29V14z"/><path d="M32 18v30M20 30h24"/></svg><h3>Medida preventiva estruturada</h3><p>Não é palestra avulsa: é programa com curadoria, ciência e continuidade.</p></div>
    <div data-rv="s" data-d="120"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 56h48"/><rect x="12" y="40" width="9" height="16"/><rect x="27.5" y="28" width="9" height="28"/><rect x="43" y="14" width="9" height="42"/><path d="M10 30l17-12 10 6 17-16"/></svg><h3>Adesão alta e mensurável</h3><p>Pelo formato sensorial, a participação é espontânea, sem coerção, sem checkbox.</p></div>
    <div data-rv="s" data-d="180"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true"><circle cx="27" cy="27" r="17"/><circle cx="27" cy="27" r="7"/><path d="M39.5 39.5L56 56"/></svg><h3>Evidência de diligência</h3><p>Demonstra à fiscalização que a empresa investe em cuidado real, não em conformidade de fachada.</p></div>
@@ -683,7 +708,7 @@ p,li{text-wrap:pretty}
  <div class="wrap">
   <div class="head"><h2 data-rv="l">Assista ao case</h2></div>
   <a class="player" data-rv="s" href="https://www.youtube.com/watch?v=TTQXmgQJZi8&amp;t=1s" target="_blank" rel="noopener" aria-label="Assistir ao vídeo do case do VR.Zen no YouTube">
-   <img class="pxi" data-px=".1" src="img/case-thumb.webp" alt="Óculos de realidade virtual e fone sobre almofada verde, com a placa do VR.Zen ao fundo">
+   <img loading="lazy" decoding="async" class="pxi" data-px=".1" src="img/case-thumb.webp" alt="Óculos de realidade virtual e fone sobre almofada verde, com a placa do VR.Zen ao fundo">
    <span class="pl"><svg viewBox="0 0 24 24"><use href="#play"/></svg></span>
    <span class="cap">Case VR.Zen · YouTube</span>
   </a>
@@ -693,7 +718,7 @@ p,li{text-wrap:pretty}
 <section class="sci topo" id="ciencia">
  <div class="stick">
   <svg class="dial" aria-hidden="true" viewBox="-100 -100 200 200"><circle class="ln" r="99"/><g id="dots"></g></svg>
-  <div class="inner"><h2>O que a ciência e o público real nos mostrou</h2></div>
+  <div class="inner"><h2>O que a ciência e o público real nos mostraram</h2></div>
   <div class="items" id="sItems"></div>
  </div>
  <div class="wrap mob" id="sMob"></div>
@@ -722,7 +747,7 @@ p,li{text-wrap:pretty}
   </div>
   <div class="vis" data-rv="r">
    <div class="circ-bg"></div>
-   <img class="cut pxi" data-px="-.08" src="img/monitoria.webp" alt="Monitora ajusta os óculos de realidade virtual de uma participante">
+   <img loading="lazy" decoding="async" class="cut pxi" data-px="-.08" src="img/monitoria.webp" alt="Monitora ajusta os óculos de realidade virtual de uma participante">
    <img class="cl pxi" data-px="-.16" src="img/cloud.webp" alt="">
   </div>
  </div>
@@ -742,7 +767,7 @@ p,li{text-wrap:pretty}
    <button class="more" type="button" data-m="f2" data-rv>Saiba mais</button>
   </div>
   <div class="vis" data-rv="l">
-   <div class="ph"><img class="pxi" data-px=".1" src="img/ilha.webp" alt="Duas pessoas usando óculos de realidade virtual numa ilha autônoma do VR.Zen"></div>
+   <div class="ph"><img loading="lazy" decoding="async" class="pxi" data-px=".1" src="img/ilha.webp" alt="Duas pessoas usando óculos de realidade virtual numa ilha autônoma do VR.Zen"></div>
    <img class="cl pxi" data-px="-.16" src="img/cloud.webp" alt="" style="left:auto;right:-14%">
   </div>
  </div>
@@ -752,7 +777,7 @@ p,li{text-wrap:pretty}
 
 
 <section class="quem">
- <div class="bg pxi" data-px=".18"><img src="img/leaves2.webp" alt=""></div>
+ <div class="bg pxi" data-px=".18"><img loading="lazy" decoding="async" src="img/leaves2.webp" alt=""></div>
  <div class="wrap">
   <div class="panel" data-rv="s">
    <div>
@@ -774,13 +799,13 @@ p,li{text-wrap:pretty}
    <h2 data-rv>Quem já caminha com a Caixote</h2>
    <div class="pgrid">
     <div class="pgroup" data-rv><h3>Clientes</h3><div class="logos">
-     <img style="width:160px" src="img/cx/senado.webp" alt="Senado Federal"><img style="width:111px" src="img/cx/cofen.webp" alt="Cofen, Conselho Federal de Enfermagem"><img style="width:148px" src="img/cx/casacor.webp" alt="Casa Cor"><img style="width:128px" src="img/cx/klimt.webp" alt="Klimt">
+     <img loading="lazy" decoding="async" style="width:160px" src="img/cx/senado.webp" alt="Senado Federal"><img loading="lazy" decoding="async" style="width:111px" src="img/cx/cofen.webp" alt="Cofen, Conselho Federal de Enfermagem"><img loading="lazy" decoding="async" style="width:148px" src="img/cx/casacor.webp" alt="Casa Cor"><img loading="lazy" decoding="async" style="width:128px" src="img/cx/klimt.webp" alt="Klimt">
     </div></div>
     <div class="pgroup" data-rv data-d="60"><h3>Fomento, patrocínio e apoio</h3><div class="logos">
-     <img style="width:136px" src="img/cx/fac.webp" alt="FAC, Fundo de Apoio à Cultura do Distrito Federal"><img style="width:148px" src="img/cx/secec.webp" alt="Secretaria de Cultura e Economia Criativa e Governo do Distrito Federal"><img style="width:137px" src="img/cx/neoenergia.webp" alt="Neoenergia"><img style="width:155px" src="img/cx/metro.webp" alt="Metrô-DF">
+     <img loading="lazy" decoding="async" style="width:136px" src="img/cx/fac.webp" alt="FAC, Fundo de Apoio à Cultura do Distrito Federal"><img loading="lazy" decoding="async" style="width:148px" src="img/cx/secec.webp" alt="Secretaria de Cultura e Economia Criativa e Governo do Distrito Federal"><img loading="lazy" decoding="async" style="width:137px" src="img/cx/neoenergia.webp" alt="Neoenergia"><img loading="lazy" decoding="async" style="width:155px" src="img/cx/metro.webp" alt="Metrô-DF">
     </div></div>
     <div class="pgroup" data-rv data-d="120"><h3>Parceiros de exibição e distribuição</h3><div class="logos">
-     <img style="width:119px" src="img/cx/catetinho.webp" alt="Museu do Catetinho"><img style="width:94px" src="img/cx/ccbr.webp" alt="Centro Cultural Três Poderes"><img style="width:55px" src="img/cx/universograos.webp" alt="Centro Cultural Universo Grãos"><img style="width:98px" src="img/cx/setima.webp" alt="Sétima Cinema"><img style="width:93px" src="img/cx/festbsb.webp" alt="59º Festival de Brasília do Cinema Brasileiro"><img style="width:103px" src="img/cx/ccbb.webp" alt="CCBB, Centro Cultural Banco do Brasil">
+     <img loading="lazy" decoding="async" style="width:119px" src="img/cx/catetinho.webp" alt="Museu do Catetinho"><img loading="lazy" decoding="async" style="width:94px" src="img/cx/ccbr.webp" alt="Centro Cultural Três Poderes"><img loading="lazy" decoding="async" style="width:55px" src="img/cx/universograos.webp" alt="Espaço do Universo Grãos"><img loading="lazy" decoding="async" style="width:98px" src="img/cx/setima.webp" alt="Sétima Cinema"><img loading="lazy" decoding="async" style="width:93px" src="img/cx/festbsb.webp" alt="59º Festival de Brasília do Cinema Brasileiro"><img loading="lazy" decoding="async" style="width:103px" src="img/cx/ccbb.webp" alt="CCBB, Centro Cultural Banco do Brasil">
     </div></div>
    </div>
   </div>
@@ -792,28 +817,28 @@ p,li{text-wrap:pretty}
   <div>
    <h2 data-rv="l">Na imprensa</h2>
    <p data-rv data-d="40">O VR.Zen e os filmes da Caixote já saíram em telejornais, jornais e portais.</p>
-   <a class="btn" data-rv href="https://www.caixotexr.com/clipping.html" target="_blank" rel="noopener">Ver o clipping completo</a>
+   <a class="btn" data-rv href="https://caixotexr.com/clipping.html" target="_blank" rel="noopener">Ver o clipping completo</a>
   </div>
   <div class="plogos" data-rv="r">
-   <img src="img/cx/p-g1.webp" alt="g1"><img src="img/cx/p-band.webp" alt="Band"><img src="img/cx/p-sbt.webp" alt="SBT"><img src="img/cx/p-correio.webp" alt="Correio Braziliense"><img src="img/cx/p-metropoles.webp" alt="Metrópoles"><img src="img/cx/p-r7.webp" alt="R7"><img src="img/cx/p-telaviva.webp" alt="Tela Viva"><img src="img/cx/p-vrfocus.webp" alt="VR Focus">
+   <img loading="lazy" decoding="async" src="img/cx/p-g1.webp" alt="g1"><img loading="lazy" decoding="async" src="img/cx/p-band.webp" alt="Band"><img loading="lazy" decoding="async" src="img/cx/p-sbt.webp" alt="SBT"><img loading="lazy" decoding="async" src="img/cx/p-correio.webp" alt="Correio Braziliense"><img loading="lazy" decoding="async" src="img/cx/p-metropoles.webp" alt="Metrópoles"><img loading="lazy" decoding="async" src="img/cx/p-r7.webp" alt="R7"><img loading="lazy" decoding="async" src="img/cx/p-telaviva.webp" alt="Tela Viva"><img loading="lazy" decoding="async" src="img/cx/p-vrfocus.webp" alt="VR Focus">
   </div>
  </div>
 </section>
 
 <section class="cont" id="contato">
- <div class="bg pxi" data-px=".16"><img src="img/dark-leaves.webp" alt=""></div>
+ <div class="bg pxi" data-px=".16"><img loading="lazy" decoding="async" src="img/dark-leaves.webp" alt=""></div>
  <div class="wrap">
   <p class="kick3" data-rv>Agende uma demonstração</p>
   <h2 data-rv data-d="40">Que tal uma pausa de verdade para o seu time?</h2>
   <p class="lead2" data-rv data-d="60">Agende uma demonstração e deixe a sua equipe sentir o que é uma <b>pausa</b> que realmente <b>restaura.</b></p>
   <div class="ctas" data-rv data-d="80">
-   <button class="btn" type="button" data-m="rep" style="background:var(--coral);color:#fff">Seja um representante</button>
+   <a class="btn cor" href="https://wa.me/5561981689036?text=Ol%C3%A1%2C%20Henrique!%20Quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20do%20VR.Zen%20na%20minha%20empresa." target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.5a8.5 8.5 0 0 0-7.4 12.7L3.5 20.5l4.5-1.1A8.5 8.5 0 1 0 12 3.5z"/><path d="M9 9.2c0 3 2.6 5.6 5.6 5.6"/></svg>Agendar pelo WhatsApp</a>
   </div>
   <div class="ctas ctas2" data-rv data-d="100">
-   <a class="btn ghost" href="https://wa.me/5561981689036?text=Ol%C3%A1%2C%20Henrique!%20Quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20do%20VR.Zen%20na%20minha%20empresa." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
-   <a class="btn ghost" href="mailto:henrique@megustafilmes.com.br?subject=Demonstra%C3%A7%C3%A3o%20do%20VR.Zen">Escreva para a gente</a>
+   <a class="btn ghost" href="mailto:henrique@megustafilmes.com.br?subject=Demonstra%C3%A7%C3%A3o%20do%20VR.Zen"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7.5l8.5 6 8.5-6"/></svg>Envie um email</a>
+   <button class="btn ghost" type="button" data-m="rep">Seja um representante</button>
    <a class="btn ghost" href="https://caixotexr.com/" target="_blank" rel="noopener">caixotexr.com</a>
-   <a class="btn ghost" href="https://www.instagram.com/caixotexr/" target="_blank" rel="noopener">@caixotexr</a>
+   <a class="btn ghost" href="https://www.instagram.com/caixotexr/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><path d="M17 7h.01"/></svg>@caixotexr</a>
   </div>
  </div>
 </section>
@@ -822,7 +847,7 @@ p,li{text-wrap:pretty}
 <section class="zen" aria-label="Nosso objetivo">
  <div class="wrap"><p class="objt" data-rv><b>Nosso objetivo é simples:</b> fazer com que, depois da experiência virtual, as pessoas tirem os óculos especiais e <b>enxerguem</b> o mundo real com <b>outros&nbsp;olhos.</b></p></div>
  <div class="zart" id="zart">
-  <img class="base" src="img/zen-base.webp" alt="O logo VR.zen composto por folhas, floresta, areia e pedras empilhadas, com um coqueiro, nuvens e araras">
+  <img class="base" src="img/zen-base.webp" alt="O logo VR.Zen composto por folhas, floresta, areia e pedras empilhadas, com um coqueiro, nuvens e araras">
   <svg class="wob" id="wob" viewBox="0 0 2126 600" aria-hidden="true">
    <defs>
     <filter id="wf" filterUnits="userSpaceOnUse" x="1150" y="250" width="500" height="300"><feTurbulence type="fractalNoise" baseFrequency="0.014 0.03" numOctaves="2" seed="4" result="n"><animate attributeName="baseFrequency" dur="7s" values="0.014 0.03;0.018 0.036;0.014 0.03" repeatCount="indefinite"/></feTurbulence><feDisplacementMap id="dm" in="SourceGraphic" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G"/></filter>
@@ -856,14 +881,14 @@ p,li{text-wrap:pretty}
    </ul>
    <h4>Especificações técnicas:</h4>
    <ul>
-    <li>Espaço necessário: 20m² (4m × 5m)</li>
+    <li>Espaço necessário: 20 m² (4 m × 5 m)</li>
     <li>Tempo de montagem: 1h30 antes do evento</li>
     <li>Duração da diária: até 8 horas de operação</li>
     <li>Capacidade média: 150–200 colaboradores/dia</li>
    </ul></template>
-<template id="m-f2"><h3>Ilha autônoma de realidade virtual</h3><p>Cuidado disponível para o seu time. O colaborador escolhe quando precisar, e a interface o conduz do óculos ao episódio desejado.</p><h4>Como funciona:</h4>
+<template id="m-f2"><h3>Ilha autônoma de realidade virtual</h3><p>Cuidado disponível para o seu time. O colaborador escolhe quando precisar, e a interface o conduz dos óculos ao episódio desejado.</p><h4>Como funciona:</h4>
    <ol>
-    <li>Seu colaborador chega à estação — sem agendamento e conhece as 6 opções e sinopses no tablet de apoio.</li>
+    <li>Seu colaborador chega à estação, sem agendamento, e conhece as 6 opções e sinopses no tablet de apoio.</li>
     <li>Veste os óculos, direciona o olhar para a foto do episódio desejado e pronto, o filme começa.</li>
     <li>Vive seu momento de pausa — e retorna ao trabalho com clareza e foco renovados.</li>
    </ol>
@@ -872,52 +897,53 @@ p,li{text-wrap:pretty}
     <li>2 óculos VR simultâneos funcionando o dia todo, todos os dias.</li>
     <li>Aluguel para períodos a partir de 1 semana e condições especiais para o pacote anual.</li>
     <li>Estação física dedicada — Mobiliário, óculos VR de última geração e periféricos.</li>
-    <li>Até 6 episódios — Interface intuitiva de auto-atendimento, fácil e no tempo de cada um.</li>
+    <li>Até 6 episódios — Interface intuitiva de autoatendimento, fácil e no tempo de cada um.</li>
     <li>Treinamento da equipe interna — Capacitação para operação, higienização e manutenção.</li>
-    <li>Suporte remoto incluso — Gerenciamento remoto dos equipamentos, com troubleshooting técnico em até 24h.</li>
+    <li>Suporte remoto incluso — Gerenciamento remoto dos equipamentos, com assistência técnica em até 24h.</li>
     <li>Possibilidade de personalização com a identidade visual da empresa.</li>
    </ul></template>
 <template id="m-cx"><h3>Caixote Histórias Imersivas</h3><p>Em nossos projetos, a tecnologia deixa de ser o centro da experiência para se tornar uma ponte: o espectador esquece os óculos e vive um momento único, pessoal e imersivo.</p><p>Os trabalhos da Caixote já receberam prêmios na África do Sul, México e Argentina, além de terem circulado por festivais e eventos em 15 países, incluindo o Marché du Film, em Cannes, e o Festival de Gramado.</p></template>
 <template id="m-rep"><h3>Seja um representante comercial</h3>
-   <p>Se você atua como consultor de RH, empresa de benefícios, corretora de saúde corporativa ou plataforma de bem-estar, o VR ZEN pode ser uma solução diferenciada e de alto valor percebido para os seus clientes.</p>
+   <p>Se você atua como consultor de RH, empresa de benefícios, corretora de saúde corporativa ou plataforma de bem-estar, o VR.Zen pode ser uma solução diferenciada e de alto valor percebido para os seus clientes.</p>
    
-    <h4>Comissão sobre vendas</h4><p>Percentual atrativo sobre cada contratação fechada diária, aluguel ou aquisição.</p>
+    <h4>Comissão sobre vendas</h4><p>Percentual atrativo sobre cada contratação fechada: diária, aluguel ou aquisição.</p>
     <h4>Materiais de apoio</h4><p>Apresentação comercial pronta, vídeo demo, fichas técnicas e cases para o seu pitch.</p>
     <h4>Território definido</h4><p>Atuação por região, sem competição interna entre parceiros.</p>
-   <p><b>Leve o VR ZEN para o seu portfólio.</b></p>
+   <p><b>Leve o VR.Zen para o seu portfólio.</b></p>
    <p>Buscamos parceiros com carteira ativa em RH, SST ou eventos corporativos. Condições comerciais definidas individualmente.</p>
   </template>
 <script>
 {
 const PL='https://www.youtube.com/playlist?list=PLo4kZBq1vP4rcDSaFShCZAjtkmdkBLp8-';
 const EP=[
- ['Reconexão com a natureza','Uma meditação guiada que conecta o espectador aos quatro elementos — fogo, água, terra e ar — em busca de paz e equilíbrio.','Carolina Young','Terapeuta e mentora de autocura'],
- ['O amor verdadeiro','A médica especialista em cuidados paliativos conta a história de um casal de idosos que em seus últimos anos de vida ressignificou para ela o sentido do amor.','Ana Claudia|Quintana Arantes','Médica, escritora, professora e palestrante'],
- ['As pequenas coisas','Aos 70 anos, o pastor e psicanalista celebra o carinho, o bom humor e a gratidão como pilares de uma vida plena.','Caio Fábio','Pastor, escritor e psicanalista'],
- ['Seja como a água','A fundadora da Comunidade Zen do Brasil reflete sobre fluidez, adaptação e resiliência.','Monja Coen','Fundadora da Comunidade Zen do Brasil'],
- ['O poder da imaginação','O educador e palhaço narra memórias de infância e o poder de observar o mundo e ir além da realidade.','Claudio Thebas','Educador, escritor e palhaço'],
- ['A beleza do silêncio','O poeta relembra noites sem luz em casa e a conexão profunda que nascia entre pais e filhos nesses momentos.','Fabrício Carpinejar','Poeta e escritor'],
- ['A trajetória que nos forma','A psicóloga clínica guia uma reflexão sobre fases de vida, transformações e a importância única de cada história.','Gabriela Casellato','Psicóloga clínica'],
- ['Respirar é existir','O astrólogo convida o espectador a uma pausa consciente, observando a própria respiração como ato meditativo.','Waldemar Falcão','Astrólogo']
+ ['Reconexão com a natureza','Uma meditação guiada que conecta o espectador aos quatro elementos — fogo, água, terra e ar — em busca de paz e equilíbrio.','Carolina Young','Terapeuta e mentora de autocura','uLBGX3J5_G8'],
+ ['O amor verdadeiro','A médica especialista em cuidados paliativos conta a história de um casal de idosos que, em seus últimos anos de vida, ressignificou para ela o sentido do amor.','Ana Claudia|Quintana Arantes','Médica, escritora, professora e palestrante','hqvtjs2qehY'],
+ ['As pequenas coisas','Aos 70 anos, o pastor e psicanalista celebra o carinho, o bom humor e a gratidão como pilares de uma vida plena.','Caio Fábio','Pastor, escritor e psicanalista','FLqYh_OVCSc'],
+ ['Seja como a água','A fundadora da Comunidade Zen do Brasil reflete sobre fluidez, adaptação e resiliência.','Monja Coen','Fundadora da Comunidade Zen do Brasil','x5WAow3G-tI'],
+ ['O poder da imaginação','O educador e palhaço narra memórias de infância e o poder de observar o mundo e ir além da realidade.','Cláudio Thebas','Educador, escritor e palhaço','0uuWmfl0EBI'],
+ ['A beleza do silêncio','O poeta relembra noites sem luz em casa e a conexão profunda que nascia entre pais e filhos nesses momentos.','Fabrício Carpinejar','Poeta e escritor','PtV_18Ai8Rk'],
+ ['A trajetória que nos forma','A psicóloga clínica guia uma reflexão sobre fases de vida, transformações e a importância única de cada história.','Gabriela Casellato','Psicóloga clínica','MQMnSABgzvI'],
+ ['Respirar é existir','O astrólogo convida o espectador a uma pausa consciente, observando a própria respiração como ato meditativo.','Waldemar Falcão','Astrólogo','6_9Atx3FAcI']
 ];
+const YT=e=>e[4]?'https://www.youtube.com/watch?v='+e[4]+'&list='+PL.split('list=')[1]:PL;
 document.getElementById('grid8').innerHTML=EP.map((e,i)=>{const n=i+1;
- const num=`<img src="img/d${n}.webp" alt="" decoding="async">`;
- return `<article class="ep" data-rv="e" data-d="${(i%4)*40}"><div class="num" aria-label="Episódio ${n}">${num}</div><div class="card"><b>${e[0]}</b><button class="more" type="button" data-m="ep${i}">Ler sinopse</button></div><div class="who"><h3 class="nm">${e[2].replace('|','<br>')}</h3><div class="role">${e[3]}</div><img class="por" src="img/p${n}.webp" alt="Retrato de ${e[2].replace('|',' ')}" width="190" height="190" decoding="async"><a class="yt" href="${PL}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#play"/></svg>Assistir</a></div></article>`}).join('');
+ const num=`<img src="img/d${n}.webp" alt="" loading="lazy" decoding="async">`;
+ return `<article class="ep" data-rv="e" data-d="${(i%4)*40}"><div class="num" aria-label="Episódio ${n}">${num}</div><div class="card"><b>${e[0]}</b><button class="more" type="button" data-m="ep${i}">Ler sinopse</button></div><div class="who"><h3 class="nm">${e[2].replace('|','<br>')}</h3><div class="role">${e[3]}</div><img class="por" src="img/p${n}.webp" alt="Retrato de ${e[2].replace('|',' ')}" width="190" height="190" loading="lazy" decoding="async"><a class="yt" href="${YT(e)}" target="_blank" rel="noopener" aria-label="Assistir a ${e[0]} no YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#play"/></svg>Assistir</a></div></article>`}).join('');
 
 const SC=[
- ['O corpo desacelera de verdade','Sessões guiadas em ambientes naturais mesmo que virtuais reduzem cortisol salivar e variabilidade cardíaca em poucos minutos. Não é só sensação. O cérebro acredita.','PubMed (PMC11526413)'],
- ['Funciona com quem está exausto','Estudos com profissionais de saúde em alto estresse mostraram queda significativa do estresse subjetivo após apenas 3 minutos de imersão VR.','Frontiers in Psychiatry'],
- ['A mente recupera o foco','VR.zen funciona como mediador de mindfulness, ativando o córtex pré-frontal e modulando a amígdala — onde mora a ansiedade. A redução da fadiga mental acumulada melhora o foco e criatividade.','JMIR Mental Health'],
+ ['O corpo desacelera de verdade','Sessões guiadas em ambientes naturais, mesmo que virtuais, reduzem o cortisol salivar e a frequência cardíaca em poucos minutos. Não é só sensação. O cérebro acredita.','Digital Health, 2024 (PMC11526413)','https://pmc.ncbi.nlm.nih.gov/articles/PMC11526413/'],
+ ['Funciona com quem está exausto','Estudos com profissionais de saúde em alto estresse mostraram queda significativa do estresse subjetivo após apenas 3 minutos de imersão em realidade virtual.','Frontiers in Psychiatry'],
+ ['A mente recupera o foco','Estudos indicam que a meditação em realidade virtual funciona como mediadora de mindfulness, ativando o córtex pré-frontal e modulando a amígdala — onde mora a ansiedade. A redução da fadiga mental acumulada melhora o foco e a criatividade.','JMIR Mental Health'],
  ['Narrativas reflexivas','Narrativas reflexivas são reconhecidas como ferramentas de desenvolvimento pessoal e de inteligência emocional.','Scientific Reports']
 ];
 document.getElementById('sItems').innerHTML=SC.map((s,i)=>`<div class="item${i?'':' on'}"><h3>${s[0]}</h3><p>${s[1]}</p><p class="src">— ${s[2]}</p></div>`).join('');
 const SI=[`<path d="M32 54S8 40 8 23a12 12 0 0 1 24-5 12 12 0 0 1 24 5c0 17-24 31-24 31z"/><path d="M12 31h10l4-7 6 14 4-7h16"/>`, `<rect x="8" y="20" width="42" height="24" rx="5"/><path d="M50 28h4v8h-4"/><path d="M31 23l-7 10h8l-6 9"/>`, `<circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="13"/><circle cx="32" cy="32" r="4"/><path d="M32 4v8M32 52v8M4 32h8M52 32h8"/>`, `<path d="M32 18c-6-5-15-6-24-5v36c9-1 18 0 24 5 6-5 15-6 24-5V13c-9-1-18 0-24 5z"/><path d="M32 18v36"/><path d="M14 22c4 0 8 1 12 3M14 30c4 0 8 1 12 3M38 25c4-2 8-3 12-3M38 33c4-2 8-3 12-3"/>`];
-document.getElementById('sMob').innerHTML='<div class="scih"><h2>O que a ciência e<br>o público real nos mostrou</h2><div class="seal" aria-hidden="true"><div class="ring2 spin" data-spin=".12"></div><img class="hz" src="img/headset-zen.webp" alt=""></div></div>'+SC.map((s,i)=>`<div class="it"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true">${SI[i]}</svg><h3>${s[0]}</h3><p class="src">${s[2]}</p><button class="more" type="button" data-m="sc${i}">Saiba mais</button></div>`).join('');
+document.getElementById('sMob').innerHTML='<div class="scih"><h2>O que a ciência e<br>o público real nos mostraram</h2><div class="seal" aria-hidden="true"><div class="ring2 spin" data-spin=".12"></div><img class="hz" src="img/headset-zen.webp" alt="" loading="lazy" decoding="async"></div></div>'+SC.map((s,i)=>`<div class="it"><svg class="ico" viewBox="0 0 64 64" aria-hidden="true">${SI[i]}</svg><h3>${s[0]}</h3><p class="src">${s[2]}</p><button class="more" type="button" data-m="sc${i}">Saiba mais</button></div>`).join('');
 
 {const mdl=document.getElementById('mdl'),mb=mdl.querySelector('.mb');
  const fill=k=>{let m;
-  if(m=/^ep(\d)$/.exec(k)){const e=EP[+m[1]];return `<h3>${e[0]}</h3><p>${e[1]}</p><p><b>${e[2].replace('|',' ')}</b> · ${e[3]}</p><a class="btn" href="${PL}" target="_blank" rel="noopener">Assistir</a>`}
-  if(m=/^sc(\d)$/.exec(k)){const c=SC[+m[1]];return `<h3>${c[0]}</h3><p>${c[1]}</p><p class="src">Fonte: ${c[2]}</p>`}
+  if(m=/^ep(\d)$/.exec(k)){const e=EP[+m[1]];return `<h3>${e[0]}</h3><p>${e[1]}</p><p><b>${e[2].replace('|',' ')}</b> · ${e[3]}</p><a class="btn" href="${YT(e)}" target="_blank" rel="noopener">Assistir</a>`}
+  if(m=/^sc(\d)$/.exec(k)){const c=SC[+m[1]];return `<h3>${c[0]}</h3><p>${c[1]}</p><p class="src">Fonte: ${c[3]?`<a href="${c[3]}" target="_blank" rel="noopener">${c[2]}</a>`:c[2]}</p>`}
   const t=document.getElementById('m-'+k);return t?t.innerHTML:''};
  document.addEventListener('click',ev=>{const b=ev.target.closest('[data-m]');
   if(b){ev.preventDefault();mb.innerHTML=fill(b.dataset.m);mdl.showModal();mdl.querySelector('.mi').scrollTop=0;return}
@@ -930,6 +956,7 @@ const RMq=matchMedia('(prefers-reduced-motion: reduce)'),WIDE=matchMedia('(min-w
 const $$=s=>[...document.querySelectorAll(s)];
 const cl=v=>v<0?0:v>1?1:v,sm=v=>v*v*(3-2*v);
 const hcs=[...document.querySelectorAll('.hc')],heroPin=document.getElementById('heroPin'),heroBirds=document.getElementById('heroBirds'),cue=document.getElementById('cue');
+const fab=document.getElementById('fab'),contSec=document.getElementById('contato');
 const nav=document.querySelector('nav'),bar=document.getElementById('bar'),heroIn=document.getElementById('heroIn');
 const sway=$$('[data-sway]').map((el,i)=>({el,a:+el.dataset.sway,o:i*1.9})),rv=$$('[data-rv]'),px=$$('[data-px]'),spin=$$('[data-spin]'),pr=$$('[data-prog]'),cnt=$$('[data-count]');
 const sci=document.querySelector('.sci'),sItems=$$('#sItems .item'),sDots=[...dots.querySelectorAll('circle')];
@@ -943,6 +970,7 @@ function frame(){
  raf=0;const vh=innerHeight,y=scrollY,max=document.documentElement.scrollHeight-vh;
  bar.style.transform=`scaleX(${max>0?(y/max).toFixed(4):0})`;
  nav.classList.toggle('solid',y>vh*.5);
+ if(fab)fab.classList.toggle('on',y>vh*.6&&contSec.getBoundingClientRect().top>vh*.9);
  if(RMq.matches)return;
  {const pin=Math.max(1,heroPin.offsetHeight-vh),pp=cl(y/pin);
   if(y<pin+vh*1.3){const L=heroBirds.offsetLeft,BW=heroBirds.offsetWidth,q=cl(pp/.9),bx=-(L+BW+30)+q*(innerWidth+BW+60);heroBirds.style.transform=`translate3d(${bx.toFixed(1)}px,${(-q*vh*.12+Math.sin(q*Math.PI*3)*vh*.025).toFixed(1)}px,0)`;
